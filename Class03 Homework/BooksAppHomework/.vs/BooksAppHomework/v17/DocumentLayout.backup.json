@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aleks\\Desktop\\ASP.NET WebApi Homework\\Class03 Homework\\BooksAppHomework\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{313DF330-A847-4B9F-AA3C-48169545122E}|BooksAppHomework\\BooksAppHomework.csproj|c:\\users\\aleks\\desktop\\asp.net webapi homework\\class03 homework\\booksapphomework\\booksapphomework\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{313DF330-A847-4B9F-AA3C-48169545122E}|BooksAppHomework\\BooksAppHomework.csproj|solutionrelative:booksapphomework\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{313DF330-A847-4B9F-AA3C-48169545122E}|BooksAppHomework\\BooksAppHomework.csproj|c:\\users\\aleks\\desktop\\asp.net webapi homework\\class03 homework\\booksapphomework\\booksapphomework\\staticdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{313DF330-A847-4B9F-AA3C-48169545122E}|BooksAppHomework\\BooksAppHomework.csproj|solutionrelative:booksapphomework\\staticdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{313DF330-A847-4B9F-AA3C-48169545122E}|BooksAppHomework\\BooksAppHomework.csproj|c:\\users\\aleks\\desktop\\asp.net webapi homework\\class03 homework\\booksapphomework\\booksapphomework\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{313DF330-A847-4B9F-AA3C-48169545122E}|BooksAppHomework\\BooksAppHomework.csproj|solutionrelative:booksapphomework\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\Users\\aleks\\Desktop\\ASP.NET WebApi Homework\\Class03 Homework\\BooksAppHomework\\BooksAppHomework\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "BooksAppHomework\\Controllers\\BooksController.cs",
+              "ToolTip": "C:\\Users\\aleks\\Desktop\\ASP.NET WebApi Homework\\Class03 Homework\\BooksAppHomework\\BooksAppHomework\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "BooksAppHomework\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAB1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T14:10:26.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StaticDb.cs",
+              "DocumentMoniker": "C:\\Users\\aleks\\Desktop\\ASP.NET WebApi Homework\\Class03 Homework\\BooksAppHomework\\BooksAppHomework\\StaticDb.cs",
+              "RelativeDocumentMoniker": "BooksAppHomework\\StaticDb.cs",
+              "ToolTip": "C:\\Users\\aleks\\Desktop\\ASP.NET WebApi Homework\\Class03 Homework\\BooksAppHomework\\BooksAppHomework\\StaticDb.cs",
+              "RelativeToolTip": "BooksAppHomework\\StaticDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T14:08:01.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\aleks\\Desktop\\ASP.NET WebApi Homework\\Class03 Homework\\BooksAppHomework\\BooksAppHomework\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "BooksAppHomework\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\aleks\\Desktop\\ASP.NET WebApi Homework\\Class03 Homework\\BooksAppHomework\\BooksAppHomework\\Models\\Book.cs",
+              "RelativeToolTip": "BooksAppHomework\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T14:07:08.096Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

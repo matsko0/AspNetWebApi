@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WEB API project")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+30eadc667cb0bd326c7faae7d113d78d1ba47953")]
 [assembly: System.Reflection.AssemblyProductAttribute("WEB API project")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WEB API project")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
